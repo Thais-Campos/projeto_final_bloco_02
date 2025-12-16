@@ -2,7 +2,7 @@ import { IsNotEmpty, IsNumber } from "class-validator";
 import { Column, Entity, ManyToOne, PrimaryGeneratedColumn } from "typeorm";
 import { Categoria } from "../../categoria/entities/categoria.entity";
 
-@Entity({ name: 'tb-produtos' })
+@Entity({ name: 'tb_produtos' })
 export class Produto {
 
     @PrimaryGeneratedColumn()
